@@ -8,5 +8,6 @@ url: https://youtu.be/ekT8YjRBQ_U
 aspect: "4:5"
 thumb: ../../assets/works/jessicaka-052.jpg
 tools: [ComfyUI]
+instagramUrl: https://www.instagram.com/p/DgfF15iqjum/
 public: true
 ---

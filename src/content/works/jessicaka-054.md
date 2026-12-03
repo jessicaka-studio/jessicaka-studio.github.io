@@ -6,5 +6,6 @@ platform: none
 aspect: "9:16"
 thumb: ../../assets/works/jessicaka-054.jpg
 tools: [ComfyUI]
+instagramUrl: https://www.instagram.com/p/DgfGCuYKDbx/
 public: true
 ---
